@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: sujalcart
+      POSTGRES_USER: sujalcart
+      POSTGRES_PASSWORD: sujalcart
+    ports:
+      - "5432:5432"
+    volumes:
+      - sujalcart_data:/var/lib/postgresql/data
+volumes:
+  sujalcart_data:
